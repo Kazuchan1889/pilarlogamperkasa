@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #091D3D;
+  --color-navy-900: #0F2F63;
+  --color-navy-800: #143B73;
+  --color-navy-700: #1D4B8F;
+
+  --color-brand-blue: #004EA2;
+  --color-brand-cyan: #00AEEF;
+
+  --color-amber-thermal: #E8A317;
+  --color-amber-gold: #F2B441;
+  --color-amber-tint: #FEF6E4;
+  --color-amber-soft: #FDE9B9;
+
+  --color-steel-50: #F6F8FA;
+  --color-steel-100: #EBF1F7;
+  --color-steel-200: #DCE4EE;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle architectural blueprint grid background for dark industrial bands */
+.bg-industrial-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-light-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 47, 99, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 47, 99, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Clean custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
