@@ -25,40 +25,40 @@ export const operationalStrengths = [
       en: '125–800 Ton Die-Casting Specialists',
     },
     description: {
-      id: 'Berpengalaman menangani overhaul mesin HPDC & LPDC lintas merek seperti Toshiba, UBE, Toyo, Jitai, dan Naniwa sejak tahun 2001.',
+      id: 'Berpengalaman sejak 2001 menangani overhaul mesin HPDC & LPDC berbagai merek seperti Toshiba, UBE, Toyo, Jitai, dan Naniwa.',
       en: 'Proven track record overhauling HPDC & LPDC machines across major brands including Toshiba, UBE, Toyo, Jitai, and Naniwa since 2001.',
     },
   },
   {
     code: '02',
     title: {
-      id: 'Fasilitas Pemesinan In-House',
+      id: 'Fasilitas Workshop In-House',
       en: 'In-House Heavy Machining Workshop',
     },
     description: {
-      id: 'Dilengkapi mesin bubut besar, milling, planer, grinding, dan line boring sendiri untuk kontrol presisi dan ketepatan jadwal pengerjaan.',
+      id: 'Memiliki mesin bubut besar, milling, planer, grinding, dan line boring sendiri sehingga kualitas pengerjaan dan waktu selesai lebih terjaga.',
       en: 'Equipped with dedicated heavy lathe, milling, planer, grinding, and line-boring machinery for strict tolerance control and reliable turnaround.',
     },
   },
   {
     code: '03',
     title: {
-      id: 'Integrasi Mekanikal, Otomasi & Robotika',
+      id: 'Mekanikal, Automation & Robotika',
       en: 'Mechanical, Automation & Robotics Integration',
     },
     description: {
-      id: 'Satu atap mulai dari perbaikan mekanikal, retrofit panel kontrol PLC/DCS, kalibrasi servo/inverter, hingga teaching robot industri.',
+      id: 'Ditangani satu tim dari perbaikan mekanikal, retrofit control panel PLC/DCS, service servo/inverter, hingga robot teaching.',
       en: 'End-to-end engineering from mechanical refurbishment and PLC/DCS control panel retrofits to servo/inverter repair and industrial robot teaching.',
     },
   },
   {
     code: '04',
     title: {
-      id: 'Solusi Pemanas Hemat Energi (PLP THERMIQ)',
+      id: 'Divisi Thermal PLP THERMIQ',
       en: 'Energy-Efficient Thermal Solutions (PLP THERMIQ)',
     },
     description: {
-      id: 'Menghadirkan Aluminum Holding Furnace berteknologi Horizontal Immersion Heater serta lini heater dan sensor suhu hingga 2320°C.',
+      id: 'Menyediakan Aluminum Holding Furnace seri TXL (Horizontal Immersion Heater), Industrial Heater, serta Thermocouple & RTD hingga 2320°C.',
       en: 'Delivering TXL Series Aluminum Holding Furnaces with Horizontal Immersion Heating plus industrial heaters and temperature sensors up to 2320°C.',
     },
   },
@@ -68,9 +68,9 @@ export const workshopFacilities = [
   {
     id: 'lathe',
     number: '01',
-    name: { id: 'Mesin Bubut (Lathe)', en: 'Heavy-Duty Lathe Machine' },
+    name: { id: 'Mesin Bubut', en: 'Heavy-Duty Lathe Machine' },
     desc: {
-      id: 'Pemesinan poros panjang seperti Tie Bar, As Ejector, dan As Injection Rod dengan konsentrisitas tinggi.',
+      id: 'Digunakan untuk pembuatan dan perbaikan poros panjang seperti Tie Bar, As Ejector, dan As Injection Rod.',
       en: 'Precision turning for long shafts including Tie Bars, Ejector Rods, and Injection Rods with tight concentricity.',
     },
     image: '/images/workshop/lathe.jpg',
@@ -80,7 +80,7 @@ export const workshopFacilities = [
     number: '02',
     name: { id: 'Mesin Milling', en: 'Milling Machines' },
     desc: {
-      id: 'Pembentukan alur, dudukan baut, dan kontur presisi untuk komponen mekanikal dan jig die-casting.',
+      id: 'Pengerjaan alur, dudukan baut, dan kontur presisi untuk berbagai spare part mekanikal mesin die-casting.',
       en: 'Slotting, mounting pocket fabrication, and precision contouring for mechanical assemblies and die-casting fixtures.',
     },
     image: '/images/workshop/milling.jpg',
@@ -90,7 +90,7 @@ export const workshopFacilities = [
     number: '03',
     name: { id: 'Mesin Planer', en: 'Heavy Planer Machine' },
     desc: {
-      id: 'Perataan permukaan bidang besar seperti platen mesin die-casting dan Additional Platen.',
+      id: 'Digunakan untuk meratakan bidang berukuran besar seperti platen mesin die-casting dan Additional Platen.',
       en: 'Large-format surface planing and squaring for die-casting machine platens and Additional Platens.',
     },
     image: '/images/workshop/planer.jpg',
@@ -100,7 +100,7 @@ export const workshopFacilities = [
     number: '04',
     name: { id: 'Mesin Grinding', en: 'Surface & Precision Grinding' },
     desc: {
-      id: 'Finishing permukaan halus dan presisi dimensi akhir untuk bushing, pin toggle, serta permukaan kontak platen.',
+      id: 'Finishing permukaan halus dan presisi dimensi akhir untuk bushing, toggle pin, serta permukaan platen.',
       en: 'Fine surface finishing and tight final tolerance grinding for bushings, toggle pins, and platen contact faces.',
     },
     image: '/images/workshop/grinding.jpg',
@@ -110,7 +110,7 @@ export const workshopFacilities = [
     number: '05',
     name: { id: 'Mesin Line Boring (Lemborring)', en: 'Horizontal Line-Boring Machine' },
     desc: {
-      id: 'Re-boring dan penyejajaran lubang tie bar serta rumah bushing pada rangka platen mesin berat.',
+      id: 'Pengerjaan boring ulang dan penyetelan kelurusan lubang tie bar serta dudukan bushing pada platen mesin.',
       en: 'Precision re-boring and axial alignment for tie-bar bores and bushing housings on heavy machine frames.',
     },
     image: '/images/workshop/lineboring.jpg',
@@ -143,7 +143,7 @@ export const clientSectors = [
   {
     id: 'pulp-packaging',
     name: {
-      id: 'Pulp, Kertas & Kemasan',
+      id: 'Pulp, Paper & Packaging',
       en: 'Pulp, Paper & Packaging',
     },
     clients: [

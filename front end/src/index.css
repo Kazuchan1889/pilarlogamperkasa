@@ -1,25 +1,25 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Barlow", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   --font-sans: "Inter", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-  --color-navy-950: #091D3D;
-  --color-navy-900: #0F2F63;
+  --color-navy-950: #071936;
+  --color-navy-900: #0B254E;
   --color-navy-800: #143B73;
   --color-navy-700: #1D4B8F;
 
   --color-brand-blue: #004EA2;
   --color-brand-cyan: #00AEEF;
 
-  --color-amber-thermal: #E8A317;
+  --color-amber-thermal: #E59A1A;
   --color-amber-gold: #F2B441;
   --color-amber-tint: #FEF6E4;
   --color-amber-soft: #FDE9B9;
 
-  --color-steel-50: #F6F8FA;
-  --color-steel-100: #EBF1F7;
+  --color-steel-50: #F7F9FC;
+  --color-steel-100: #EDF2F7;
   --color-steel-200: #DCE4EE;
 }
 
@@ -34,22 +34,65 @@
   }
 }
 
-/* Subtle architectural blueprint grid background for dark industrial bands */
-.bg-industrial-grid {
-  background-image:
-    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 40px 40px;
+/* Marquee animation for client strip */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
 }
 
-.bg-light-grid {
-  background-image:
-    linear-gradient(to right, rgba(15, 47, 99, 0.045) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(15, 47, 99, 0.045) 1px, transparent 1px);
-  background-size: 36px 36px;
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
 }
 
-/* Clean custom scrollbar */
+.animate-marquee-left {
+  display: flex;
+  width: max-content;
+  animation: marquee-left 44s linear infinite;
+}
+
+.animate-marquee-right {
+  display: flex;
+  width: max-content;
+  animation: marquee-right 48s linear infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee-left,
+.marquee-wrapper:hover .animate-marquee-right {
+  animation-play-state: paused;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+/* Subtle architectural grid overlay used sparingly on dark brand bands */
+.bg-subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom sleek scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
@@ -59,7 +102,7 @@
 }
 ::-webkit-scrollbar-thumb {
   background: #94a3b8;
-  border-radius: 2px;
+  border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
   background: #64748b;

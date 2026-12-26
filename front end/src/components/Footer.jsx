@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MapPin, Phone, Mail, Printer } from 'lucide-react';
+import { MapPin, Phone, Mail, Printer, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
 import { companyInfo } from '../data/companyData';
 
@@ -8,20 +8,20 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#091D3D] text-slate-300 border-t-4 border-[#E8A317]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+    <footer className="bg-[#071936] text-slate-300 border-t border-white/10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
-          {/* Brand & Dual Identity */}
+          {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
             <div className="flex flex-wrap items-center gap-3">
-              <div className="bg-white px-3 py-2 rounded-sm">
+              <div className="bg-white px-3.5 py-2 rounded-lg">
                 <img
                   src="/images/brand/logo-plp.png"
                   alt="PT. Pilar Logam Perkasa"
                   className="h-9 w-auto object-contain"
                 />
               </div>
-              <div className="bg-white px-3 py-2 rounded-sm">
+              <div className="bg-white px-3.5 py-2 rounded-lg">
                 <img
                   src="/images/brand/logo-thermiq.png"
                   alt="PLP THERMIQ"
@@ -29,17 +29,28 @@ export default function Footer() {
                 />
               </div>
             </div>
-            <p className="text-sm leading-relaxed text-slate-300/90 max-w-sm">
+            <p className="text-sm leading-relaxed text-slate-300/85 max-w-sm">
               {t('footer.tagline')}
             </p>
-            <div className="text-xs font-mono text-[#F2B441] tracking-wider">
-              EST. 2001 · TANGERANG, INDONESIA
+            <div className="flex flex-wrap gap-2 pt-1">
+              {companyInfo.hotlines.map((line) => (
+                <a
+                  key={line.wa}
+                  href={`https://wa.me/${line.wa}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-[#F2B441] hover:bg-white/10 transition-colors"
+                >
+                  <span>{line.display}</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              ))}
             </div>
           </div>
 
           {/* Navigation */}
           <div className="lg:col-span-2">
-            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-white mb-4">
+            <h3 className="font-display text-sm font-bold text-white mb-4">
               {t('footer.navTitle')}
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -73,7 +84,7 @@ export default function Footer() {
 
           {/* Core Offerings */}
           <div className="lg:col-span-3">
-            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-white mb-4">
+            <h3 className="font-display text-sm font-bold text-white mb-4">
               {t('footer.divisionsTitle')}
             </h3>
             <ul className="space-y-2.5 text-sm">
@@ -82,7 +93,7 @@ export default function Footer() {
                   to="/products?tab=goods&cat=furnace"
                   className="hover:text-white transition-colors"
                 >
-                  Aluminum Holding Furnace (TXL Series)
+                  Aluminum Holding Furnace (TXL)
                 </Link>
               </li>
               <li>
@@ -120,15 +131,17 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Details */}
+          {/* Office Contact */}
           <div className="lg:col-span-3">
-            <h3 className="font-display text-sm font-bold uppercase tracking-wider text-white mb-4">
+            <h3 className="font-display text-sm font-bold text-white mb-4">
               {t('footer.contactTitle')}
             </h3>
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#F2B441] shrink-0 mt-0.5" />
-                <span className="leading-snug text-slate-300/90">{companyInfo.address}</span>
+                <span className="leading-snug text-slate-300/85">
+                  {companyInfo.address}
+                </span>
               </li>
               <li className="flex items-center gap-2.5 font-mono text-xs">
                 <Phone className="w-4 h-4 text-[#F2B441] shrink-0" />
@@ -152,15 +165,12 @@ export default function Footer() {
         </div>
       </div>
 
-      {/* Bottom Legal Bar */}
-      <div className="border-t border-white/10 bg-[#06152D]">
+      <div className="border-t border-white/10 bg-[#051229]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
           <span>
             &copy; {year} {companyInfo.name}. {t('footer.rights')}
           </span>
-          <span className="font-mono text-[11px] text-slate-500">
-            PLP ENGINEERING · PLP THERMIQ
-          </span>
+          <span className="text-slate-500">Cipondoh, Tangerang · Est. 2001</span>
         </div>
       </div>
     </footer>
