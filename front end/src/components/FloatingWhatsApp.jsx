@@ -97,17 +97,13 @@ export default function FloatingWhatsApp() {
         )}
       </AnimatePresence>
 
-      {/* Compact circular FAB on mobile, full pill on sm+ */}
+      {/* Compact circular FAB on mobile, full pill on sm+ (calm, zero blinking animation) */}
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="group inline-flex items-center justify-center gap-2.5 w-12 h-12 sm:w-auto sm:h-auto sm:px-4 sm:py-3 rounded-full bg-[#0B254E] hover:bg-[#004EA2] text-white shadow-lg shadow-[#0B254E]/30 border border-white/15 transition-all cursor-pointer relative"
+        className="group inline-flex items-center justify-center gap-2.5 w-12 h-12 sm:w-auto sm:h-auto sm:px-4 sm:py-3 rounded-full bg-[#0B254E] hover:bg-[#004EA2] text-white shadow-lg shadow-[#0B254E]/30 border border-white/15 transition-all cursor-pointer"
         aria-label="WhatsApp Sales Consultation"
       >
-        <span className="absolute -top-0.5 -right-0.5 sm:static flex h-2.5 w-2.5">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
-          <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400" />
-        </span>
         <MessageCircle className="w-5 h-5 sm:w-4 sm:h-4 text-[#F2B441]" />
         <span className="hidden sm:inline text-xs sm:text-sm font-semibold tracking-tight">
           {lang === 'id' ? 'Chat WhatsApp' : 'WhatsApp Sales'}
