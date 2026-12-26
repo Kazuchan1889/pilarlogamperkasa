@@ -70,7 +70,7 @@ export default function FloatingWhatsApp() {
                         ? `Hotline WhatsApp ${i + 1} (PLP & THERMIQ)`
                         : `WhatsApp Hotline ${i + 1} (PLP & THERMIQ)`}
                     </div>
-                    <div className="font-mono text-sm font-semibold text-[#0B254E] mt-0.5">
+                    <div className="font-sans tabular-nums text-sm font-semibold text-[#0B254E] mt-0.5">
                       {line.display}
                     </div>
                   </div>

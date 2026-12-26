@@ -139,7 +139,7 @@ export default function ContactPage() {
                         <div className="text-xs font-semibold text-slate-500">
                           {t('contact.officePhoneLabel')}
                         </div>
-                        <div className="font-mono text-xs text-slate-800 mt-1 space-y-0.5">
+                        <div className="font-sans tabular-nums text-sm font-medium text-slate-800 mt-1 space-y-0.5">
                           {companyInfo.officePhones.map((p) => (
                             <div key={p}>{p}</div>
                           ))}
@@ -153,7 +153,7 @@ export default function ContactPage() {
                         <div className="text-xs font-semibold text-slate-500">
                           {t('contact.faxLabel')}
                         </div>
-                        <div className="font-mono text-xs text-slate-800 mt-1">
+                        <div className="font-sans tabular-nums text-sm font-medium text-slate-800 mt-1">
                           {companyInfo.fax}
                         </div>
                       </div>
@@ -193,7 +193,7 @@ export default function ContactPage() {
                         >
                           <div className="flex items-center gap-2.5">
                             <MessageCircle className="w-4 h-4 text-emerald-600" />
-                            <span className="font-mono text-sm font-semibold text-[#0B254E]">
+                            <span className="font-sans tabular-nums text-sm font-semibold text-[#0B254E]">
                               {line.display}
                             </span>
                           </div>

@@ -39,7 +39,7 @@ export default function Footer() {
                   href={`https://wa.me/${line.wa}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-mono px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-[#F2B441] hover:bg-white/10 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-sans tabular-nums font-medium px-3 py-1.5 rounded-md bg-white/5 border border-white/10 text-[#F2B441] hover:bg-white/10 transition-colors"
                 >
                   <span>{line.display}</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
@@ -143,11 +143,11 @@ export default function Footer() {
                   {companyInfo.address}
                 </span>
               </li>
-              <li className="flex items-center gap-2.5 font-mono text-xs">
+              <li className="flex items-center gap-2.5 font-sans tabular-nums text-sm">
                 <Phone className="w-4 h-4 text-[#F2B441] shrink-0" />
                 <span>{companyInfo.officePhones.join(' / ')}</span>
               </li>
-              <li className="flex items-center gap-2.5 font-mono text-xs">
+              <li className="flex items-center gap-2.5 font-sans tabular-nums text-sm">
                 <Printer className="w-4 h-4 text-[#F2B441] shrink-0" />
                 <span>Fax: {companyInfo.fax}</span>
               </li>
