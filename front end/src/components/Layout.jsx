@@ -12,7 +12,7 @@ export default function Layout({ children }) {
     <div className="min-h-screen flex flex-col bg-white text-slate-900 overflow-x-clip">
       <ScrollToTop />
       <Navbar />
-      <main className={`flex-1 ${isHome ? '' : 'pt-[74px]'}`}>{children}</main>
+      <main className={`flex-1 ${isHome ? '' : 'pt-[64px] sm:pt-[74px]'}`}>{children}</main>
       <Footer />
       <FloatingWhatsApp />
     </div>

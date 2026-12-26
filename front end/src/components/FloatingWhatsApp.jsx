@@ -26,7 +26,7 @@ export default function FloatingWhatsApp() {
       : 'Hello PT. Pilar Logam Perkasa, I would like to inquire about your products / services.';
 
   return (
-    <div ref={ref} className="fixed bottom-5 right-5 z-40 flex flex-col items-end">
+    <div ref={ref} className="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-40 flex flex-col items-end">
       <AnimatePresence>
         {open && (
           <motion.div
@@ -34,7 +34,7 @@ export default function FloatingWhatsApp() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 8, scale: 0.96 }}
             transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="mb-3 w-72 sm:w-80 bg-white border border-slate-200 rounded-xl shadow-2xl overflow-hidden"
+            className="mb-3 w-[calc(100vw-2rem)] max-w-[320px] bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden"
           >
             <div className="bg-[#0B254E] text-white px-4 py-3.5 flex items-center justify-between">
               <div>
@@ -62,7 +62,7 @@ export default function FloatingWhatsApp() {
                   href={`https://wa.me/${line.wa}?text=${encodeURIComponent(defaultMsg)}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="flex items-center justify-between p-3 bg-white border border-slate-200/90 hover:border-[#004EA2] rounded-lg transition-all group"
+                  className="flex items-center justify-between p-3 bg-white border border-slate-200/90 hover:border-[#004EA2] rounded-xl transition-all group"
                 >
                   <div>
                     <div className="text-[11px] font-medium text-slate-500">
@@ -83,7 +83,7 @@ export default function FloatingWhatsApp() {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="flex items-center justify-center gap-2 w-full py-2.5 px-3 text-xs font-semibold text-[#0B254E] hover:text-[#004EA2] bg-white border border-slate-200 hover:border-[#0B254E] rounded-lg transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-2.5 px-3 text-xs font-semibold text-[#0B254E] hover:text-[#004EA2] bg-white border border-slate-200 hover:border-[#0B254E] rounded-xl transition-colors"
               >
                 <FileText className="w-3.5 h-3.5" />
                 <span>
@@ -97,18 +97,19 @@ export default function FloatingWhatsApp() {
         )}
       </AnimatePresence>
 
+      {/* Compact circular FAB on mobile, full pill on sm+ */}
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
-        className="group inline-flex items-center gap-2.5 pl-4 pr-4 py-3 rounded-full bg-[#0B254E] hover:bg-[#004EA2] text-white shadow-lg shadow-[#0B254E]/25 border border-white/15 transition-all cursor-pointer"
+        className="group inline-flex items-center justify-center gap-2.5 w-12 h-12 sm:w-auto sm:h-auto sm:px-4 sm:py-3 rounded-full bg-[#0B254E] hover:bg-[#004EA2] text-white shadow-lg shadow-[#0B254E]/30 border border-white/15 transition-all cursor-pointer relative"
         aria-label="WhatsApp Sales Consultation"
       >
-        <span className="relative flex h-2.5 w-2.5">
+        <span className="absolute -top-0.5 -right-0.5 sm:static flex h-2.5 w-2.5">
           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-60" />
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400" />
         </span>
-        <MessageCircle className="w-4 h-4 text-[#F2B441]" />
-        <span className="text-xs sm:text-sm font-semibold tracking-tight">
+        <MessageCircle className="w-5 h-5 sm:w-4 sm:h-4 text-[#F2B441]" />
+        <span className="hidden sm:inline text-xs sm:text-sm font-semibold tracking-tight">
           {lang === 'id' ? 'Chat WhatsApp' : 'WhatsApp Sales'}
         </span>
       </button>
